@@ -1,8 +1,8 @@
 
 [Technical Writing Assessment_Rajiv Chowdhary.docx](https://github.com/Raajiv87/Sample/files/9474883/Technical.Writing.Assessment_Rajiv.Chowdhary.docx)
+[Scheduler User Manual-Sample.docx](https://github.com/Raajiv87/Sample/files/9475109/Scheduler.User.Manual-Sample.docx)
+[Scheduler User Manual-Sample.pdf](https://github.com/Raajiv87/Sample/files/9475111/Scheduler.User.Manual-Sample.pdf)
 
-[Scheduler User Manual -Sample.pdf](https://github.com/Raajiv87/Sample/files/9449827/Scheduler.User.Manual.-Sample.pdf)
-[Scheduler User Manual-Sample.docx](https://github.com/Raajiv87/Sample/files/9449828/Scheduler.User.Manual-Sample.docx)
 
 [Profile Manager Guide.pdf](https://github.com/Raajiv87/Sample/files/9441693/Profile.Manager.Guide.pdf)
 [Workflow User Guide.pdf](https://github.com/Raajiv87/Sample/files/9441701/Workflow.User.Guide.pdf)
